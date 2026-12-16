@@ -148,6 +148,14 @@
     margin-left: auto; padding: 0.4rem 0.7rem; border: 1px solid var(--border);
     border-radius: 8px; font-size: 0.85rem; min-width: 180px;
   }
+  .url {
+    color: var(--accent); text-decoration: none; font-size: 0.78rem;
+    display: inline-block; max-width: 340px; overflow: hidden;
+    text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom;
+  }
+  .url:hover { text-decoration: underline; }
+  .url-full { max-width: none; white-space: normal; }
+  .muted { color: var(--muted); }
   .note { font-size: 0.78rem; color: var(--muted); margin-top: 0.65rem; }
   .placeholder-row td { color: var(--muted); font-style: italic; }
   footer { margin-top: 1.5rem; color: var(--muted); font-size: 0.8rem; }
@@ -166,6 +174,8 @@
   <div class="main-tabs">
     <button class="main-tab active" data-view="visitas" type="button">1. Visitas (Search Console)</button>
     <button class="main-tab" data-view="palavras" type="button">2. Posição das palavras</button>
+    <button class="main-tab" data-view="links" type="button">3. Links Postados (34)</button>
+    <button class="main-tab" data-view="blog" type="button">4. Blog (4)</button>
   </div>
 
   <section class="view active" id="view-visitas">
@@ -342,6 +352,158 @@
     </div>
   </section>
 
+  <section class="view" id="view-links">
+    <div class="cards">
+      <div class="card">
+        <div class="label">Links postados</div>
+        <div class="value">34</div>
+        <div class="hint">Com site e data</div>
+      </div>
+      <div class="card">
+        <div class="label">18/11</div>
+        <div class="value">20</div>
+        <div class="hint">Primeiro lote</div>
+      </div>
+      <div class="card">
+        <div class="label">03/12</div>
+        <div class="value">7</div>
+      </div>
+      <div class="card">
+        <div class="label">09/12</div>
+        <div class="value">7</div>
+      </div>
+      <div class="card">
+        <div class="label">Sem site</div>
+        <div class="value">6</div>
+        <div class="hint">Âncora pronta, site em branco</div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-h">
+        <h2>Links postados</h2>
+        <div class="chips">
+          <span class="chip" id="links-count">40 linhas</span>
+        </div>
+      </div>
+      <div class="filters">
+        <input class="search" id="links-search" type="search" placeholder="Buscar âncora, site ou URL..." style="margin-left:0; min-width:240px" />
+      </div>
+      <div class="table-wrap" style="max-height:680px">
+        <table id="links-table">
+          <thead>
+            <tr>
+              <th class="rank">#</th>
+              <th>Âncora</th>
+              <th>Link</th>
+              <th>Site</th>
+              <th>Data</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="rank">1</td><td class="kw">otomodelação</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://radiomundo.com.br/sua-regiao-informacoes-uteis-sobre-otomodelacao/" target="_blank" rel="noopener">radiomundo.com.br/sua-regiao-informacoes-uteis-sobre-otomodelacao/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">2</td><td class="kw">otomodelação de orelha</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://transformacampinas.com.br/guia-pratico-sobre-otomodelacao/" target="_blank" rel="noopener">transformacampinas.com.br/guia-pratico-sobre-otomodelacao/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">3</td><td class="kw">o que é otomodelação</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://seebfloripa.com.br/dicas-objetivas-para-quem-busca-otomodelacao/" target="_blank" rel="noopener">seebfloripa.com.br/dicas-objetivas-para-quem-busca-otomodelacao/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">4</td><td class="kw">otomodelação antes e depois</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://ponte21.com.br/guia-pratico-sobre-otomodelacao/" target="_blank" rel="noopener">ponte21.com.br/guia-pratico-sobre-otomodelacao/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">5</td><td class="kw">como funciona a otomodelação</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://nwblumenau.com.br/dicas-objetivas-para-quem-busca-otomodelacao/" target="_blank" rel="noopener">nwblumenau.com.br/dicas-objetivas-para-quem-busca-otomodelacao/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">6</td><td class="kw">otomodelação com fios</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://frotaemercado.com.br/sua-regiao-informacoes-uteis-sobre-otomodelacao/" target="_blank" rel="noopener">frotaemercado.com.br/sua-regiao-informacoes-uteis-sobre-otomodelacao/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">7</td><td class="kw">https://draluanameireles.com.br/</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://camimigrantes.com.br/pontos-de-atencao-em-otomodelacao/" target="_blank" rel="noopener">camimigrantes.com.br/pontos-de-atencao-em-otomodelacao/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">8</td><td class="kw">https://draluanameireles.com.br/</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://potenciagrill.com.br/dicas-objetivas-para-quem-busca-otomodelacao/" target="_blank" rel="noopener">potenciagrill.com.br/dicas-objetivas-para-quem-busca-otomodelacao/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">9</td><td class="kw">https://draluanameireles.com.br/</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://naoaceitocorrupcao.com.br/otomodelacao-o-que-saber-antes-de-decidir/" target="_blank" rel="noopener">naoaceitocorrupcao.com.br/otomodelacao-o-que-saber-antes-de-decidir/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">10</td><td class="kw">clique aqui</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://forumdelideresloreal.com.br/pontos-de-atencao-em-otomodelacao/" target="_blank" rel="noopener">forumdelideresloreal.com.br/pontos-de-atencao-em-otomodelacao/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">11</td><td class="kw">otomodelação definitiva</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://liberalplan.com.br/pontos-de-atencao-em-otomodelacao-definitiva/" target="_blank" rel="noopener">liberalplan.com.br/pontos-de-atencao-em-otomodelacao-definitiva/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">12</td><td class="kw">otomodelação é definitiva</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://webiso.com.br/dicas-objetivas-para-quem-busca-otomodelacao-definitiva/" target="_blank" rel="noopener">webiso.com.br/dicas-objetivas-para-quem-busca-otomodelacao-definitiva/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">13</td><td class="kw">otomodelação é definitivo</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://psymotion.com.br/guia-pratico-sobre-otomodelacao-definitiva/" target="_blank" rel="noopener">psymotion.com.br/guia-pratico-sobre-otomodelacao-definitiva/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">14</td><td class="kw">otomodelação de orelha é definitivo</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://provala.com.br/como-escolher-melhor-em-otomodelacao-definitiva/" target="_blank" rel="noopener">provala.com.br/como-escolher-melhor-em-otomodelacao-definitiva/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">15</td><td class="kw">quanto custa otomodelação definitiva</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://hotellumini.com.br/dicas-objetivas-para-quem-busca-otomodelacao-definitiva/" target="_blank" rel="noopener">hotellumini.com.br/dicas-objetivas-para-quem-busca-otomodelacao-definitiva/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">16</td><td class="kw">valor otomodelação definitiva</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://sorrentinocursos.com.br/dicas-objetivas-para-quem-busca-otomodelacao-definitiva/" target="_blank" rel="noopener">sorrentinocursos.com.br/dicas-objetivas-para-quem-busca-otomodelacao-definitiva/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">17</td><td class="kw">https://draluanameireles.com.br/otomodelacao-definitiva</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://poodleclube.com.br/dicas-objetivas-para-quem-busca-otomodelacao-definitiva/" target="_blank" rel="noopener">poodleclube.com.br/dicas-objetivas-para-quem-busca-otomodelacao-definitiva/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">18</td><td class="kw">https://draluanameireles.com.br/otomodelacao-definitiva/</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://polarisweb.com.br/otomodelacao-definitiva-o-que-saber-antes-de-decidir/" target="_blank" rel="noopener">polarisweb.com.br/otomodelacao-definitiva-o-que-saber-antes-de-decidir/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">19</td><td class="kw">https://draluanameireles.com.br/otomodelacao-definitiva</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://observatoriosocialdorio.com.br/guia-pratico-sobre-otomodelacao-definitiva/" target="_blank" rel="noopener">observatoriosocialdorio.com.br/guia-pratico-sobre-otomodelacao-definitiva/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">20</td><td class="kw">saiba mais</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://nomedasualoja.com.br/dicas-objetivas-para-quem-busca-otomodelacao-definitiva/" target="_blank" rel="noopener">nomedasualoja.com.br/dicas-objetivas-para-quem-busca-otomodelacao-definitiva/</a></td><td>18/11</td></tr>
+            <tr><td class="rank">21</td><td class="kw">otomodelação ou otoplastia</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://visaomarket.com.br/avaliacao-inicial-o-que-saber-em-sua-regiao/" target="_blank" rel="noopener">visaomarket.com.br/avaliacao-inicial-o-que-saber-em-sua-regiao/</a></td><td>03/12</td></tr>
+            <tr><td class="rank">22</td><td class="kw">diferença entre otoplastia e otomodelação</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://portaldorevendedorraizen.com.br/comparacao-de-opcoes-o-que-saber-em-sua-regiao/" target="_blank" rel="noopener">portaldorevendedorraizen.com.br/comparacao-de-opcoes-o-que-saber-em-sua-regiao/</a></td><td>03/12</td></tr>
+            <tr><td class="rank">23</td><td class="kw">o que é otomodelação de orelha</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://sardinhaatubarao.com.br/o-que-muda-na-rotina-ao-buscar-otomodelacao-ou-otoplastia/" target="_blank" rel="noopener">sardinhaatubarao.com.br/o-que-muda-na-rotina-ao-buscar-otomodelacao-ou-otoplastia/</a></td><td>03/12</td></tr>
+            <tr><td class="rank">24</td><td class="kw">otomodelação como funciona</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://revistacomuna.com.br/otomodelacao-ou-otoplastia-passo-a-passo/" target="_blank" rel="noopener">revistacomuna.com.br/otomodelacao-ou-otoplastia-passo-a-passo/</a></td><td>03/12</td></tr>
+            <tr><td class="rank">25</td><td class="kw">quanto custa otomodelação</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://resweb.com.br/otomodelacao-ou-otoplastia-para-quem-esta-comecando/" target="_blank" rel="noopener">resweb.com.br/otomodelacao-ou-otoplastia-para-quem-esta-comecando/</a></td><td>03/12</td></tr>
+            <tr><td class="rank">26</td><td class="kw">quem pode fazer otomodelação</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://projetoundf.com.br/otomodelacao-ou-otoplastia-avaliacao-inicial/" target="_blank" rel="noopener">projetoundf.com.br/otomodelacao-ou-otoplastia-avaliacao-inicial/</a></td><td>03/12</td></tr>
+            <tr><td class="rank">27</td><td class="kw">https://draluanameireles.com.br/</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://portalbeiju.com.br/otomodelacao-ou-otoplastia-passo-a-passo/" target="_blank" rel="noopener">portalbeiju.com.br/otomodelacao-ou-otoplastia-passo-a-passo/</a></td><td>03/12</td></tr>
+            <tr><td class="rank">28</td><td class="kw">https://draluanameireles.com.br/</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://mundiallogic.com.br/como-se-preparar-para-comparacao-de-opcoes/" target="_blank" rel="noopener">mundiallogic.com.br/como-se-preparar-para-comparacao-de-opcoes/</a></td><td>09/12</td></tr>
+            <tr><td class="rank">29</td><td class="kw">https://draluanameireles.com.br/</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://maiabank.com.br/sua-regiao-urgencia-em-resolver-a-demanda-e-otomodelacao-ou-otoplastia/" target="_blank" rel="noopener">maiabank.com.br/sua-regiao-urgencia-em-resolver-a-demanda-e-otomodelacao-ou-otoplastia/</a></td><td>09/12</td></tr>
+            <tr><td class="rank">30</td><td class="kw">clique aqui</td><td><a class="url" href="https://draluanameireles.com.br/" target="_blank" rel="noopener">draluanameireles.com.br</a></td><td><a class="url" href="https://livrariaixtlan.com.br/otomodelacao-ou-otoplastia-cuidados-do-dia-a-dia/" target="_blank" rel="noopener">livrariaixtlan.com.br/otomodelacao-ou-otoplastia-cuidados-do-dia-a-dia/</a></td><td>09/12</td></tr>
+            <tr><td class="rank">31</td><td class="kw">a otomodelação é definitiva</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://joceiltongomes.com.br/quando-vale-avancar-com-a-otomodelacao-e-definitiva/" target="_blank" rel="noopener">joceiltongomes.com.br/quando-vale-avancar-com-a-otomodelacao-e-definitiva/</a></td><td>09/12</td></tr>
+            <tr><td class="rank">32</td><td class="kw">otomodelação definitiva dura quanto tempo</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://imovicorretor.com.br/sua-regiao-dificuldade-para-comparar-opcoes-e-a-otomodelacao-e-definitiva/" target="_blank" rel="noopener">imovicorretor.com.br/sua-regiao-dificuldade-para-comparar-opcoes-e-a-otomodelacao-e-definitiva/</a></td><td>09/12</td></tr>
+            <tr><td class="rank">33</td><td class="kw">otomodelação definitiva resultados</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://doefacilonline.com.br/como-comparar-opcoes-de-a-otomodelacao-e-definitiva/" target="_blank" rel="noopener">doefacilonline.com.br/como-comparar-opcoes-de-a-otomodelacao-e-definitiva/</a></td><td>09/12</td></tr>
+            <tr><td class="rank">34</td><td class="kw">otomodelação definitiva antes e depois</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td><a class="url" href="https://gmembers.com.br/a-otomodelacao-e-definitiva-planejamento-do-proximo-passo/" target="_blank" rel="noopener">gmembers.com.br/a-otomodelacao-e-definitiva-planejamento-do-proximo-passo/</a></td><td>09/12</td></tr>
+            <tr><td class="rank">35</td><td class="kw">otomodelação definitiva com fios</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td class="muted">—</td><td class="muted">—</td></tr>
+            <tr><td class="rank">36</td><td class="kw">como funciona otomodelação definitiva</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td class="muted">—</td><td class="muted">—</td></tr>
+            <tr><td class="rank">37</td><td class="kw">https://draluanameireles.com.br/otomodelacao-definitiva</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td class="muted">—</td><td class="muted">—</td></tr>
+            <tr><td class="rank">38</td><td class="kw">https://draluanameireles.com.br/otomodelacao-definitiva/</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td class="muted">—</td><td class="muted">—</td></tr>
+            <tr><td class="rank">39</td><td class="kw">https://draluanameireles.com.br/otomodelacao-definitiva</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td class="muted">—</td><td class="muted">—</td></tr>
+            <tr><td class="rank">40</td><td class="kw">saiba mais</td><td><a class="url" href="https://draluanameireles.com.br/otomodelacao-definitiva/" target="_blank" rel="noopener">/otomodelacao-definitiva/</a></td><td class="muted">—</td><td class="muted">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="panel-b">
+        <p class="note">As 6 últimas linhas vieram só com âncora e página de destino. Site e data ficam em branco até serem preenchidos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="view-blog">
+    <div class="cards">
+      <div class="card">
+        <div class="label">Artigos</div>
+        <div class="value">4</div>
+        <div class="hint">Publicados em 14/12</div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-h">
+        <h2>Blog</h2>
+        <div class="chips"><span class="chip">14/12/2026</span></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="rank">#</th>
+              <th>Título</th>
+              <th>URL</th>
+              <th>Data</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="rank">1</td>
+              <td class="kw">Quem pode fazer otomodelação: indicações, contraindicações e avaliação</td>
+              <td><a class="url url-full" href="https://draluanameireles.com.br/blog/quem-pode-fazer-otomodelacao" target="_blank" rel="noopener">draluanameireles.com.br/blog/quem-pode-fazer-otomodelacao</a></td>
+              <td>14/12</td>
+            </tr>
+            <tr>
+              <td class="rank">2</td>
+              <td class="kw">Como corrigir orelha de abano: opções, técnicas e o que considerar</td>
+              <td><a class="url url-full" href="https://draluanameireles.com.br/blog/como-corrigir-orelha-de-abano" target="_blank" rel="noopener">draluanameireles.com.br/blog/como-corrigir-orelha-de-abano</a></td>
+              <td>14/12</td>
+            </tr>
+            <tr>
+              <td class="rank">3</td>
+              <td class="kw">Otomodelação é definitiva? Entenda como funciona a durabilidade dos resultados</td>
+              <td><a class="url url-full" href="https://draluanameireles.com.br/blog/otomodelacao-e-definitiva" target="_blank" rel="noopener">draluanameireles.com.br/blog/otomodelacao-e-definitiva</a></td>
+              <td>14/12</td>
+            </tr>
+            <tr>
+              <td class="rank">4</td>
+              <td class="kw">O que é otoplastia, como funciona e quais são as alternativas?</td>
+              <td><a class="url url-full" href="https://draluanameireles.com.br/blog/o-que-e-otoplastia" target="_blank" rel="noopener">draluanameireles.com.br/blog/o-que-e-otoplastia</a></td>
+              <td>14/12</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <footer>Relatório SEO · draluanameireles.com.br · dezembro de 2026</footer>
 </div>
 <script>
@@ -403,26 +565,45 @@
     count.textContent = shown + (shown === 1 ? " palavra" : " palavras");
   }
 
-  document.querySelectorAll(".filter-btn").forEach((btn) => {
+  document.querySelectorAll("#view-palavras .filter-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
-      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+      document.querySelectorAll("#view-palavras .filter-btn").forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
       band = btn.dataset.band;
       apply();
     });
   });
   search.addEventListener("input", apply);
-  document.querySelectorAll("th.sortable").forEach((th) => {
+  document.querySelectorAll("#kw-table th.sortable").forEach((th) => {
     th.addEventListener("click", () => {
       const key = th.dataset.sort;
       if (sortKey === key) sortDir *= -1;
       else { sortKey = key; sortDir = key === "pos" ? 1 : 1; }
-      document.querySelectorAll("th.sortable").forEach((h) => h.classList.remove("asc", "desc"));
+      document.querySelectorAll("#kw-table th.sortable").forEach((h) => h.classList.remove("asc", "desc"));
       th.classList.add(sortDir === 1 ? "asc" : "desc");
       apply();
     });
   });
   apply();
+
+  const linksSearch = document.getElementById("links-search");
+  const linksBody = document.querySelector("#links-table tbody");
+  const linksCount = document.getElementById("links-count");
+  linksSearch.addEventListener("input", () => {
+    const q = linksSearch.value.trim().toLowerCase();
+    let n = 0;
+    let shown = 0;
+    linksBody.querySelectorAll("tr").forEach((row) => {
+      const ok = !q || row.textContent.toLowerCase().includes(q);
+      row.classList.toggle("hidden", !ok);
+      if (ok) {
+        shown += 1;
+        n += 1;
+        row.querySelector(".rank").textContent = String(n);
+      }
+    });
+    linksCount.textContent = shown + (shown === 1 ? " linha" : " linhas");
+  });
 })();
 </script>
 </body>
